@@ -1,0 +1,149 @@
+{
+  "network": "StudioNet",
+  "source_commit": "63f2b6c501f32627e3f1dcbed2b617c6dd9b796d",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0xd465eC867841803be0f1E757cFAB0A7d8014Bc31",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x102b219bd5b214aa789368d53631127a6b04068cdefca689a66c04e3f60de3af",
+      "receipt": {
+        "hash": "0x102b219bd5b214aa789368d53631127a6b04068cdefca689a66c04e3f60de3af",
+        "address": "0x16bd22A23a1025866710971bA070533877E2c61C",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "reversible",
+      "signer": "0xd465eC867841803be0f1E757cFAB0A7d8014Bc31",
+      "nonce": "0x1",
+      "functionName": "count",
+      "args": [
+        "ehsandto/bracelet-orbits/63f2b6c501f32627e3f1dcbed2b617c6dd9b796d/fixtures/reversible.txt",
+        "80c7344c8023cb2686deb116d0bd8ad7109dd3fe7ac02cd66a6b6821b78a0a40"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x8a205f8e62c87937ec523e34eb5a34d606ee22ef49cd50e7a8cfc37e28fd17cf",
+      "receipt": {
+        "hash": "0x8a205f8e62c87937ec523e34eb5a34d606ee22ef49cd50e7a8cfc37e28fd17cf",
+        "address": "0x16bd22A23a1025866710971bA070533877E2c61C",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "oriented",
+      "signer": "0xd465eC867841803be0f1E757cFAB0A7d8014Bc31",
+      "nonce": "0x2",
+      "functionName": "count",
+      "args": [
+        "ehsandto/bracelet-orbits/63f2b6c501f32627e3f1dcbed2b617c6dd9b796d/fixtures/oriented.txt",
+        "a7b91af5e380794371fa05f8f70feb24411e7f98cbb068beefac72c1536290c2"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xe57754636f48b36f8e148075eb4d5d28ae011fbd2b6924c97c73660307ff4abb",
+      "receipt": {
+        "hash": "0xe57754636f48b36f8e148075eb4d5d28ae011fbd2b6924c97c73660307ff4abb",
+        "address": "0x16bd22A23a1025866710971bA070533877E2c61C",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0xd465eC867841803be0f1E757cFAB0A7d8014Bc31",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x16bd22A23a1025866710971bA070533877E2c61C",
+  "source": {
+    "address": "0x16bd22A23a1025866710971bA070533877E2c61C",
+    "source_match": true,
+    "sha256": "bc97fb568506009f2e33e7a91e0772b88c39a2286fb83dd28a9da9733eb72ee2"
+  },
+  "results": {
+    "reversible": {
+      "arrangements": 11,
+      "design": {
+        "counts": {
+          "BLUE": 2,
+          "GREEN": 2,
+          "RED": 2
+        },
+        "reflection": true
+      },
+      "fixed_sum": 132,
+      "group_size": 12,
+      "reflections": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "rotations": [
+        90,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "sha256": "80c7344c8023cb2686deb116d0bd8ad7109dd3fe7ac02cd66a6b6821b78a0a40",
+      "source": "The craft brief calls for exactly two red beads, two blue beads, and two green beads in a closed loop. Beads of the same color are interchangeable. Turning the loop around its center preserves the design. Turning the loop over, reversing its color order, also preserves the design. Every order with these counts is allowed.\n",
+      "status": "READY",
+      "url": "https://raw.githubusercontent.com/ehsandto/bracelet-orbits/63f2b6c501f32627e3f1dcbed2b617c6dd9b796d/fixtures/reversible.txt"
+    },
+    "oriented": {
+      "arrangements": 16,
+      "design": {
+        "counts": {
+          "BLUE": 2,
+          "GREEN": 2,
+          "RED": 2
+        },
+        "reflection": false
+      },
+      "fixed_sum": 96,
+      "group_size": 6,
+      "reflections": [],
+      "rotations": [
+        90,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      "sha256": "a7b91af5e380794371fa05f8f70feb24411e7f98cbb068beefac72c1536290c2",
+      "source": "The craft brief calls for exactly two red beads, two blue beads, and two green beads in a closed loop. Beads of the same color are interchangeable. Turning the loop around its center preserves the design. Reflections are distinct and never count as equivalences. Every order with these counts is allowed.\n",
+      "status": "READY",
+      "url": "https://raw.githubusercontent.com/ehsandto/bracelet-orbits/63f2b6c501f32627e3f1dcbed2b617c6dd9b796d/fixtures/oriented.txt"
+    }
+  },
+  "verified": true
+}
