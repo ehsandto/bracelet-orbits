@@ -1,0 +1,1 @@
+The craft brief calls for exactly two red beads, two blue beads, and two green beads in a closed loop. Beads of the same color are interchangeable. Turning the loop around its center preserves the design. Turning the loop over, reversing its color order, also preserves the design. Every order with these counts is allowed.
